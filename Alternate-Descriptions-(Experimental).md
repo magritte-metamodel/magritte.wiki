@@ -15,3 +15,4 @@ projectPresentationsIn: container for: messages
 				display: [ :l | d read: messages ];
 				title: d label;
 				children: #children ]
+```
