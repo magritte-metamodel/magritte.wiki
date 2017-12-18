@@ -4,6 +4,8 @@ The action itself can be any valuable (e.g. aBlock, aSelector)
 
 ## Usage
 ```smalltalk
+descriptionClipBaseline
+	<magritteActionDescription>
 	MAActionDescription new
 		label: 'Copy Baseline Load Snippet'; "[1]"
 		action: [ Clipboard clipboardText: self baselineLoadSnippet ];
