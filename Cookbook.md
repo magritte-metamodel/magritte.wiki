@@ -14,3 +14,13 @@ add
 
 ## On-the-Fly Description Modification
 Subclass MAAdaptiveModel. The original Magritte paper mentioned (on page 10) turning it into a Trait so it could be applied to *any* class
+
+## Extending Descriptions from the Outside
+Let's say you have a description that you'd like to extend, but it's in a package that you can't modify. Just use the `magritteDescription:` annotation. For example:
+```smalltalk
+MARelationDescription>>#descriptionClassesWithMorphic: description
+	<magritteDescription: #descriptionClasses>
+	^ description
+			morphClass: MATokenCompletionMorph;
+			yourself
+```
