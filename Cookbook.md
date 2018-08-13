@@ -35,3 +35,20 @@ Object>>#printMagritteOn: concatenates child descriptions into a print string an
 MyDescribedObject>>#printOn: aStream
         self printMagritteOn: aStream
 ```
+
+## [FEATURE]: Description-Aware Lazy Inst Var Initialization
+Return the current value of a field, or the default specified in the description
+
+### Usage Example
+```smalltalk
+	MyDomainObject>>#getter
+		^ self maLazyFromDescriptionOf: #getter
+```	
+where:
+```smalltalk	
+	MyDomainObject>>#getterDescription
+		^ MAElementDescription new
+			accessor: #getter;
+			default: 1;
+			yourself
+```
