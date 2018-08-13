@@ -27,3 +27,11 @@ MARelationDescription>>#descriptionClassesWithMorphic: description
 
 ## Dynamic Options
 INSERT DESCRIPTION HERE
+
+## [FEATURE]: Print-By-Descriptions
+  
+Object>>#printMagritteOn: concatenates child descriptions into a print string and can easily be used like:
+```smalltalk
+MyDescribedObject>>#printOn: aStream
+        self printMagritteOn: aStream
+```
