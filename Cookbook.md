@@ -52,3 +52,6 @@ where:
 			default: 1;
 			yourself
 ```
+
+## Bootstrapping
+The `TMagritteBootstrap` trait in the `Magritte-Bootstrap` package uses the magic of DNU to handle unimplemented messages via descriptions. In other words, an unknown #phoneNumber message would return a phone number if there was a child description with a #phoneNumber selector or instVar accessor.
