@@ -31,3 +31,6 @@ patchRelativeToBase: oldValue as: description of: receiver
 	^ self patchRelativeToBase: oldValue
 ```
 This would allow us to consider each update to `aPerson`'s name individually and not as an atomic operation. We may want to accept the new first name, but reject the new middle name.
+
+# UI
+There is a very-barebones spike called `MAPatchBrowser`
