@@ -10,3 +10,16 @@ Note that, whenever you redefine `#=` it is important to redefine `#hash` approp
 hash
 	^ self maHash
 ```
+
+## Meta-Described Accessors
+
+Given `aDescription`, like `MABooleanDescription new`, you can now work with accessors via Magritte (e.g. in a Morphic form).
+
+As a test, let's try to use our description to read `Smalltalk os isMacOSX:`
+
+In a MA Morphic form, click "Remove" for the current null accessor.
+Now choose `MAChainAccessor` from the dropdown
+In the popup form:
+a. For the first accessor, choose `MASelectorAccessor` the dropdown and fill `os` into the edit field
+b. For the second accessor, choose `MASelectorAccessor` the dropdown and fill `isMacOSX` into the edit field
+Now, DoIt: `myDescription read: Smalltalk "==> true | false"`
