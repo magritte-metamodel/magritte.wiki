@@ -44,7 +44,7 @@ Here's a description from the "Magritte - Web Development" paper:
 >**Relationship Descriptions.**... The referenced objects are described by the referencing description, which is – if not manually defined by the developer – automatically built from the intersection of the element descriptions. (Section 2.3 on page 7)
 
 And another clue [from "Dynamic Web Development with Seaside"](http://book.seaside.st/book/advanced/magritte/descriptions):
-> The selected items are described by the referencing description.
+> Option Descriptions... The selected items are described by the referencing description.
 
 ### Word on the Street
 Here's some info pieced together from the ML:
